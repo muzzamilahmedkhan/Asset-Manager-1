@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useLocation } from "wouter";
-import { Shield, CheckCircle, Clock, User, ChevronRight } from "lucide-react";
+import { Shield, CheckCircle, Clock, ChevronRight } from "lucide-react";
 
 export default function UpsellPage() {
   const [, navigate] = useLocation();
@@ -20,30 +20,35 @@ export default function UpsellPage() {
 
   return (
     <div className="min-h-screen flex flex-col" style={{ backgroundColor: "#0a1628" }}>
-      {/* Top bar */}
+      {/* Urgency bar */}
       <div className="text-center py-3 text-sm font-semibold text-white" style={{ backgroundColor: "#bf0a30" }}>
         Limited availability for consultations. Secure your spot today.
       </div>
 
       <div className="flex-1 max-w-2xl mx-auto w-full px-4 py-12">
-        {/* Success badge */}
+
+        {/* Purchase confirmed badge */}
         <div className="text-center mb-8">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium mb-6" style={{ backgroundColor: "#0d1f3c", color: "#4ade80", border: "1px solid #1e3a5f" }}>
             <CheckCircle className="w-4 h-4" />
-            Purchase Complete — Video Access Granted
+            Your Video Access Is Ready ✅
           </div>
 
-          <div className="flex items-center justify-center gap-3 mb-4">
+          <div className="flex items-center justify-center gap-3 mb-5">
             <div className="w-12 h-12 rounded-full flex items-center justify-center" style={{ backgroundColor: "#bf0a30" }}>
               <Shield className="w-6 h-6 text-white" />
             </div>
           </div>
 
+          <p className="text-sm font-semibold mb-3" style={{ color: "#9ab4d6" }}>Before you go…</p>
+
           <h1 className="text-3xl md:text-4xl font-extrabold text-white mb-4">
-            Want Personal Help With Your Process?
+            Want Additional Guidance to Help You Complete Your SF-86 with Confidence?
           </h1>
-          <p className="text-lg mb-2" style={{ color: "#9ab4d6" }}>
-            One exclusive upgrade available — for a limited time.
+
+          <p className="text-base leading-relaxed" style={{ color: "#9ab4d6" }}>
+            If you'd like extra support, you can book a one-on-one consultation to walk through general questions 
+            and help you better understand how to approach your SF-86 using publicly available information.
           </p>
         </div>
 
@@ -67,19 +72,13 @@ export default function UpsellPage() {
               <span style={{ color: "#9ab4d6" }}>/ session</span>
             </div>
 
-            <p className="mb-6 leading-relaxed" style={{ color: "#9ab4d6" }}>
-              If you want additional clarity or have specific questions, a one-on-one consultation 
-              provides personalized support tailored to your situation. A private session designed 
-              to guide you through your specific case.
-            </p>
-
             <div className="space-y-3 mb-8">
               {[
-                "Direct answers to your specific questions",
-                "Clear, personalized guidance for your situation",
-                "Help understanding your specific circumstances",
-                "Confidence moving forward with a clear path",
-                "Private one-on-one session with an experienced educator",
+                "Get clarity on sections you're unsure about",
+                "Ask general questions about completing your form",
+                "Reduce confusion and second-guessing",
+                "Feel more confident before submitting",
+                "Private one-on-one session tailored to your situation",
               ].map((item, i) => (
                 <div key={i} className="flex items-start gap-3">
                   <CheckCircle className="w-5 h-5 flex-shrink-0 mt-0.5" style={{ color: "#4ade80" }} />
@@ -96,8 +95,7 @@ export default function UpsellPage() {
             >
               {loading ? "Processing..." : (
                 <>
-                  <User className="w-5 h-5" />
-                  Book Your Consultation — $300
+                  📞 YES — BOOK MY CONSULTATION ($300)
                   <ChevronRight className="w-5 h-5" />
                 </>
               )}
@@ -105,20 +103,21 @@ export default function UpsellPage() {
 
             <div className="mt-4 rounded-lg p-3 border text-center" style={{ backgroundColor: "#0a1628", borderColor: "#1e3a5f" }}>
               <p className="text-xs" style={{ color: "#9ab4d6" }}>
-                Consultations are for educational purposes only. Not affiliated with any government agency. No guarantees of outcome.
+                <span className="font-semibold">Disclaimer:</span> This consultation is for educational purposes only and is based on publicly available information. 
+                It does not provide legal advice or official government guidance. No specific outcomes can be guaranteed.
               </p>
             </div>
           </div>
         </div>
 
-        {/* Skip */}
+        {/* Decline — small and subtle */}
         <div className="text-center">
           <button
             onClick={handleSkip}
-            className="text-sm transition-colors hover:opacity-80 underline underline-offset-2"
-            style={{ color: "#9ab4d6" }}
+            className="text-sm transition-colors hover:opacity-70"
+            style={{ color: "#4a6080" }}
           >
-            No thanks, I'll continue with just the video
+            No thanks, I'll continue with the video
           </button>
         </div>
       </div>

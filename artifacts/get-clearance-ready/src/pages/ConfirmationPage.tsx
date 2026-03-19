@@ -15,31 +15,25 @@ export default function ConfirmationPage() {
           </div>
         </div>
 
+        <h1 className="text-3xl md:text-4xl font-extrabold text-white mb-3">
+          You're In — Your Video Access Is Ready ✅
+        </h1>
+
         {isConsultation ? (
-          <>
-            <h1 className="text-3xl md:text-4xl font-extrabold text-white mb-4">
-              You're All Set!
-            </h1>
-            <p className="text-lg mb-2" style={{ color: "#9ab4d6" }}>
-              Your consultation has been booked and you have access to the instructional video.
-            </p>
-          </>
+          <p className="text-lg mb-2" style={{ color: "#9ab4d6" }}>
+            Your consultation has been booked and you have access to the instructional video.
+          </p>
         ) : (
-          <>
-            <h1 className="text-3xl md:text-4xl font-extrabold text-white mb-4">
-              Purchase Complete!
-            </h1>
-            <p className="text-lg mb-2" style={{ color: "#9ab4d6" }}>
-              You now have access to the SF-86 Instructional Video.
-            </p>
-          </>
+          <p className="text-lg mb-2" style={{ color: "#9ab4d6" }}>
+            Your purchase is complete. You now have access to the SF-86 Instructional Video.
+          </p>
         )}
 
-        <p className="mb-8" style={{ color: "#4a6080" }}>
-          A confirmation email with your access details has been sent to your email address.
+        <p className="text-sm mb-8" style={{ color: "#4a6080" }}>
+          Check your email for access. Your confirmation and video link have been sent.
         </p>
 
-        {/* Cards */}
+        {/* Access cards */}
         <div className="space-y-4 mb-8 text-left">
           <div className="rounded-xl border p-5 flex items-start gap-4" style={{ backgroundColor: "#0d1f3c", borderColor: "#1e3a5f" }}>
             <div className="w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0" style={{ backgroundColor: "#bf0a30" }}>
@@ -74,7 +68,7 @@ export default function ConfirmationPage() {
             <div>
               <p className="font-bold text-white mb-1">Check Your Email</p>
               <p className="text-sm" style={{ color: "#9ab4d6" }}>
-                Your purchase receipt and access instructions are on their way. Check your spam folder if you don't see it within a few minutes.
+                Your receipt and access instructions are on their way. Check your spam folder if you don't see it within a few minutes.
               </p>
             </div>
           </div>
@@ -82,9 +76,9 @@ export default function ConfirmationPage() {
 
         {/* Disclaimer */}
         <div className="rounded-lg border p-4 text-xs text-center space-y-1" style={{ backgroundColor: "#0d1f3c", borderColor: "#1e3a5f" }}>
-          <p style={{ color: "#9ab4d6" }}>This purchase is for educational purposes only.</p>
-          <p style={{ color: "#9ab4d6" }}>Not affiliated with any government agency. No guarantees of outcome.</p>
-          <p className="font-semibold" style={{ color: "#e07b7b" }}>NO REFUNDS — Digital Product</p>
+          <p style={{ color: "#9ab4d6" }}>This purchase is for educational purposes only. Not affiliated with any government agency.</p>
+          <p style={{ color: "#9ab4d6" }}>No guarantees of outcome. Content is based on publicly available information.</p>
+          <p className="font-semibold" style={{ color: "#e07b7b" }}>All purchases are non-refundable.</p>
         </div>
       </div>
     </div>
