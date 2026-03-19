@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Get Clearance Ready"
+version = "1.0.0"
+id = "artifacts/get-clearance-ready"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21351
+
+[services.development]
+run = "pnpm --filter @workspace/get-clearance-ready run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/get-clearance-ready", "run", "build" ]
+publicDir = "artifacts/get-clearance-ready/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21351"
+BASE_PATH = "/"

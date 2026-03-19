@@ -1,0 +1,1006 @@
+Project Overview
+
+Build a complete, minimal, high-converting sales funnel for a digital product called “Get Clearance Ready”. The funnel must follow a simple structure: a landing page focused on selling a $99 instructional video, followed by an upsell page offering a $300 consultation, and finally a confirmation page. The design must prioritize simplicity, clarity, and fast decision-making. Do not overcomplicate anything. The user should move step-by-step without confusion.
+
+Step 1: Landing Page (Primary Conversion Page)
+
+Create a clean, above-the-fold focused landing page with a two-column layout. On the left side, place a boxed section that clearly presents the problems users face when completing the SF-86 form. Use a strong heading like “Struggling with Your SF-86?” and include short bullet points such as not knowing how to answer questions, fear of making mistakes, second-guessing responses, confusion about required information, and concern about delays. Keep this section simple, readable, and emotionally relatable. This is the hero section heading and text: Educational Guidance for Clearance Readiness
+
+Get Clearance Ready
+with Confidence
+We break down the clearance process into clear, actionable steps — so you understand what to expect, how to prepare, and what to do at every stage. General education to help you feel informed and ready.
+
+below this heading and text on the left side, SF-86 box and on the right side instruction video. OK.
+
+ LANDING PAGE COPY
+Headline (Top of Page)
+
+
+
+Step-by-Step Guidance to Navigate Complex Processes with Confidence
+
+
+
+Subheadline
+
+
+
+Clear, simple instruction designed to help you avoid mistakes, reduce stress, and understand exactly what to expect.
+
+
+
+Section: The Problem
+
+
+
+Trying to figure everything out on your own can feel overwhelming.
+
+
+
+Instructions can be confusing
+
+
+
+It’s easy to make mistakes without realizing it
+
+
+
+You may not know what to expect
+
+
+
+Small errors can create unnecessary delays
+
+
+
+Section: The Solution
+
+
+
+This educational system is designed to simplify the process and give you clarity.
+
+
+
+Everything is broken down into easy-to-follow steps so you can move forward with confidence.
+
+
+
+Section: What You’ll Learn
+
+
+
+Step-by-step guidance explained in plain language
+
+
+
+Common mistakes and how to avoid them
+
+
+
+What to expect throughout the process
+
+
+
+Practical tips based on real-world experience
+
+
+
+Call-to-Action Buttons
+
+
+
+👉 Get the Instructional Video
+👉 Book a Consultation
+
+
+
+Trust Section
+
+
+
+This website provides educational information only and is not affiliated with any government agency.
+
+
+
+Closing Statement
+
+
+
+Get the clarity and confidence you need to move forward the right way.
+
+
+
+On the right side, create a strong purchase box. This box should include the title “SF-86 Instructional Video”, the price clearly displayed as $99, and a short description explaining that it is a step-by-step instructional video based on publicly available information to help users understand and complete their SF-86 confidently. Below this, add a large, bold, full-width button labeled “Purchase Instructional Video”.
+
+Inside this purchase box, clearly display important compliance and policy statements in visible text: “NO REFUNDS. This is a digital product.”, “Not affiliated with any government agency.”, and “No guarantees of outcome.” These should be easy to notice but still cleanly designed.
+
+Do not include any navigation menu, multiple buttons, or extra distractions. This page must have only one goal: get the user to purchase the video immediately. The layout must be mobile responsive and visually balanced.
+
+
+Below this hero section, there is new section content: Does This Sound Familiar?
+Many people preparing for the clearance process face the same obstacles. You're not alone — and there's a better way forward.
+
+Overwhelming Complexity
+The clearance process involves many forms, timelines, and requirements. It can be hard to know where to start or what to prioritize.
+
+Conflicting Information
+Online searches return contradictory advice. Without reliable guidance, it's easy to second-guess every step.
+
+Fear of Costly Mistakes
+Errors in documentation or missed deadlines can lead to delays or complications that set you back significantly.
+
+No Clear Roadmap
+Most people go through this without a structured plan, spending unnecessary time and energy on trial and error.
+
+Then new section: There Is a Clearer Path
+Our educational resources organize publicly available information into straightforward, sequential guidance. Whether you prefer to learn independently at your own pace or want personalized support from an experienced educator, we offer exactly the level of help you need. Clear language. Practical steps. A process you can actually follow.
+
+ VIDEO SALES PAGE
+Headline
+
+
+
+Complete Step-by-Step Instructional Guide
+
+
+
+Description
+
+
+
+This instructional video walks you through the process in a clear, structured way so you can understand each step and avoid common mistakes.
+
+
+
+What’s Included
+
+
+
+Full video walkthrough
+
+
+
+Clear explanations in simple language
+
+
+
+Key insights to help you avoid errors
+
+
+
+Guidance based on real-world experience
+
+
+
+Price Section
+
+
+
+One-Time Purchase – Instant Access
+
+
+
+Button
+
+
+
+👉 Buy Now
+
+ CONSULTATION PAGE
+Headline
+
+
+
+Get Personalized Guidance
+
+
+
+Description
+
+
+
+If you want additional clarity or have specific questions, a one-on-one consultation provides personalized support tailored to your situation.
+
+
+
+What You Get
+
+
+
+Direct answers to your questions
+
+
+
+Clear, personalized guidance
+
+
+
+Help understanding your specific situation
+
+
+
+Confidence moving forward
+
+
+
+Button
+
+
+
+👉 Schedule Your Consultation
+
+
+
+Note
+
+
+
+Consultations are for educational purposes only.
+
+
+
+🔥 OPTIONAL (HIGHLY RECOMMENDED ADD-ON)
+Urgency Line (Use on both funnels)
+
+
+
+Limited availability for consultations. Secure your spot today.
+
+
+
+💡 FINAL STRATEGY TIP
+
+
+
+This setup is exactly how online education businesses make money:
+
+
+
+Most people will buy the video
+
+
+
+Some will upgrade to consultation
+
+
+
+Both funnels work together
+
+The cost of the video is $99
+
+The cost of the consultation is $300 for one hour
+
+Please remove all that language
+
+A Tactical Compliance Practice
+
+Defending.
+
+Integrity.
+
+Securing.
+
+Truth.
+
+Basically all that language has got to go
+
+The only thing that can stay is the part that says "Expert guidance you can trust-delivering clarity, confidence and results"
+
+PLEASE CALL ME ASAP!
+
+I am going to get into a LOT of trouble if you do not take that info off of there immediately!
+
+
+Step 2: Checkout Flow (Simple and Direct)
+
+When the user clicks the purchase button, trigger a simple checkout experience. This can be either a popup or a dedicated checkout page, but it must remain minimal. Include only essential fields: Full Name, Email, Phone Number, and Address. Keep the design clean and friction-free.
+
+Ensure the payment system is ready for Stripe or a similar gateway. After successful payment, the user must automatically be redirected to the upsell page. Do not add unnecessary steps or distractions in this process.
+
+Step 3: Upsell Page (Consultation Offer)
+
+After the purchase is completed, create a dedicated upsell page offering a one-on-one consultation. This page should have a clean, centered layout with a strong headline such as “Want Personal Help With Your SF-86?” followed by a short explanation that users can receive personalized guidance based on their situation.
+
+Include a section with clear value points like personalized advice, direct answers to questions, help avoiding mistakes, and clear next steps. Then present a clean offer box with the title “1-on-1 Consultation”, the price set at $300, and a short description explaining that this is a private session designed to guide them through their specific case.
+
+Add a prominent button labeled “Book Your Consultation”. Below it, include a smaller secondary option that says “No thanks, I’ll continue with just the video” which leads to the confirmation page.
+
+Also include a compliance note stating that the consultation is for educational purposes only, not affiliated with any government agency, and does not guarantee any outcome.
+
+ Instructional Video Description (Use This)
+
+
+
+Take the guesswork out of the process.
+
+
+
+This step-by-step instructional video is designed to give you a clear understanding of what to expect and how to move through the process with confidence.
+
+
+
+Instead of trying to piece together information from multiple sources, this guide breaks everything down into simple, easy-to-follow steps so you can avoid common mistakes and unnecessary delays.
+
+
+
+Whether you’re just getting started or need clarity on specific parts, this video provides practical, straightforward guidance to help you stay on track.
+
+
+
+⸻
+
+
+
+✅ What You’ll Get
+• Clear, step-by-step explanations
+• Simplified breakdown of complex information
+• Common mistakes and how to avoid them
+• Practical tips to help you move forward with confidence
+
+
+
+⸻
+
+
+
+💡 Who This Is For
+
+
+
+This is ideal for individuals who want clear, organized guidance and prefer a straightforward explanation rather than trying to figure everything out on their own.
+
+
+
+⸻
+
+
+
+🔒 Important Note (Keep This In)
+
+
+
+This video is for educational purposes only and is not affiliated with any government agency.
+
+
+
+⸻
+
+
+
+🔥 Call to Action (Right Under Description)
+
+
+
+👉 Get Instant Access Now
+
+
+
+⸻
+
+
+
+💡 Small Tip That Increases Sales
+
+
+
+Right above your “Buy Now” button, add this line:
+
+
+
+“Instant access. Watch at your own pace.”
+
+Step 4: Confirmation Page (Final Step)
+
+Create a simple confirmation page that appears after either completing the upsell purchase or skipping it. This page should confirm that the user has successfully purchased the instructional video.
+
+Include a message like “Your purchase is complete. You now have access to the instructional video.” Provide clear next steps, such as how they will receive access (email or direct link). Keep this page clean, minimal, and reassuring.
+
+Design and UX Guidelines
+
+Use a clean, modern, and professional design style. Avoid clutter, long paragraphs, and unnecessary sections. The Primary color scehme is American Flag color Red, White, and Blue.  Focus on readability, spacing, and hierarchy. Use subtle colors (navy, white, light gray, and soft red accents). Buttons should be bold and clearly visible. The entire experience should feel fast, simple, and easy to follow.
+
+Do not include unnecessary animations, complex layouts, or multiple navigation elements. Every page should have a single clear purpose.
+
+
+Get Clearance Ready
+
+
+
+⸻
+
+
+
+“This service provides general guidance to help applicants organize information before completing the SF-86.
+We are not affiliated with the U.S. Government and do not influence clearance decisions.”
+
+
+
+Commonly asked questions:
+
+
+
+1. “Do I have to list every job, even short ones?”
+
+
+
+Yes.
+You must list all employment for the required timeframe (usually 10 years, or since age 18 depending on the section).
+
+
+
+People often worry about:
+• Temporary jobs
+• Part-time jobs
+• Self-employment
+• Jobs they quit quickly
+
+
+
+If there are gaps, they must be explained in the unemployment section.
+
+
+
+⸻
+
+
+
+2. “What if I can’t remember exact dates?”
+
+
+
+Approximate dates are acceptable if the person truly cannot remember.
+
+
+
+Best practice:
+• Use month/year estimates
+• Add a note like: “Dates are approximate.”
+
+
+
+Investigators can verify through records later.
+
+
+
+⸻
+
+
+
+3. “Do I have to list every address I’ve lived at?”
+
+
+
+Yes, every residence during the required period (usually 10 years).
+
+
+
+Common confusion:
+• College dorms
+• Temporary stays longer than 90 days
+• Military housing
+• Living with family
+
+
+
+If you stayed somewhere more than 90 days, it must usually be listed.
+
+
+
+⸻
+
+
+
+4. “Who can I list as someone who knew me at that address?”
+
+
+
+The verifier must:
+• Know you lived there
+• Not be a relative
+• Ideally be a neighbor, roommate, landlord, or friend
+
+
+
+People often ask if coworkers count — yes, if they can confirm residence.
+
+
+
+⸻
+
+
+
+5. “Do I have to list foreign travel?”
+
+
+
+Yes, all foreign travel outside the U.S. during the reporting period must be listed unless it falls under certain official government travel categories.
+
+
+
+Common questions:
+• Cruises that stopped in foreign ports
+• Mexico or Canada day trips
+• Work travel abroad
+
+
+
+Most of these still must be listed.
+
+
+
+⸻
+
+
+
+6. “Do I have to list marijuana use even if it’s legal in my state?”
+
+
+
+Yes.
+
+
+
+Federal clearance rules follow federal law, not state law. Marijuana is still illegal federally.
+
+
+
+Subjects must disclose:
+• Marijuana use
+• Drug experimentation
+• Misuse of prescription drugs
+
+
+
+Honesty is far more important than the conduct itself.
+
+
+
+⸻
+
+
+
+7. “What counts as ‘close and continuing contact’ with a foreign national?”
+
+
+
+This question confuses many people.
+
+
+
+Generally includes:
+• Close friends
+• Romantic partners
+• Regular communication
+• Business partners
+
+
+
+Usually does NOT include:
+• Casual acquaintances
+• Store clerks
+• One-time interactions
+
+
+
+⸻
+
+
+
+8. “What if I had financial problems but fixed them?”
+
+
+
+They should still be reported if they meet the criteria.
+
+
+
+Examples:
+• Collections
+• Charged-off debt
+• Tax liens
+• Bankruptcy
+
+
+
+However, resolved issues often mitigate concerns, especially if:
+• Payment plans exist
+• Debts were paid
+• The issue is old.
+
+
+
+⸻
+
+
+
+9. “Do I have to list arrests if charges were dropped?”
+
+
+
+Yes.
+
+
+
+The SF-86 asks about arrests and charges, not just convictions.
+
+
+
+People must report:
+• Arrests
+• Citations
+• Court appearances
+
+
+
+Except for certain minor traffic offenses under the reporting threshold.
+
+
+
+⸻
+
+
+
+10. “What if I forgot something after submitting the form?”
+
+
+
+They should:
+• Notify the investigator during the interview
+• Or contact their security officer
+
+
+
+Adding information later is not a problem. Investigators expect corrections.
+
+
+
+Problem
+
+
+
+Confused About Your SF-86?
+
+
+
+The SF-86 is detailed, time-consuming, and easy to get wrong.
+Mistakes and unclear answers can slow everything down.
+
+
+
+✔ Not sure how to answer certain questions
+✔ Worried about making mistakes
+✔ Second-guessing your responses
+
+
+
+⸻
+
+
+
+Solution
+
+
+
+Get Clear. Get Confident. Get It Done Right.
+
+
+
+Step-by-step video guidance using publicly available information to help you complete your SF-86 clearly and accurately.
+
+
+
+⸻
+
+
+
+Button
+
+
+
+🎥 BUY THE VIDEO NOW
+
+
+
+Instant access • Watch anytime
+
+
+
+⸻
+
+
+
+Disclaimer (small text at bottom)
+
+
+
+Disclaimer:
+This product is for educational purposes only and is based solely on publicly available information.
+It does not provide legal advice or official government guidance.
+This product is not affiliated with any government agency.
+Purchase does not guarantee any specific outcome.
+
+
+
+⸻
+
+
+
+🎯 DESIGN SETTINGS (IMPORTANT)
+• No menu at top
+• Center everything
+• Button = full width
+• Big font for headline
+• Tight spacing (so it fits on one screen)
+• Use subtle divider line between problem & solution
+
+
+
+⸻
+
+
+
+🔥 WHY THIS ONE CRUSHES
+• They instantly recognize their problem
+• You immediately present the solution
+• Button shows up before they overthink it
+• No distractions = higher conversion
+
+
+
+🔝 HEADER
+
+
+
+Get Clearance Ready
+
+
+
+⸻
+
+
+
+🧾 PRODUCT TITLE
+
+
+
+SF-86 Instructional Video Guide
+
+
+
+⸻
+
+
+
+✅ WHAT THEY’RE BUYING
+• ✔ Step-by-step video guidance
+• ✔ Clear explanation of each section
+• ✔ Designed using publicly available information
+• ✔ Watch anytime at your own pace
+
+
+
+⸻
+
+
+
+💰 PRICE
+
+
+
+$99 (good starting price — we can adjust later)
+
+
+
+⸻
+
+
+
+🔘 BUTTON (VERY IMPORTANT)
+
+
+
+🎥 COMPLETE PURCHASE
+
+
+
+Under it (small text):
+
+
+
+Instant access immediately after purchase
+
+
+
+⸻
+
+
+
+🔒 TRUST + COMPLIANCE (BOTTOM)
+
+
+
+Disclaimer:
+
+
+
+This product is for educational purposes only and is based solely on publicly available information.
+It does not provide legal advice or official government guidance.
+This product is not affiliated with any government agency.
+Purchase does not guarantee any specific outcome.
+
+
+
+⸻
+
+
+
+Refund Policy:
+
+
+
+All purchases are non-refundable.
+
+
+
+⸻
+
+
+
+🎯 DESIGN RULES (CRITICAL)
+• ❌ No distractions (no menu, no links)
+• ✅ Clean, centered layout
+• ✅ Large button
+• ✅ Simple form (name, email, payment only)
+
+
+
+Right above the button, add this line:
+
+
+
+“Get it done right the first time—without second-guessing.”
+
+
+
+👉 Upsell Page (Consultation)
+
+
+
+🔝 HEADER
+
+
+
+Get Clearance Ready
+
+
+
+⸻
+
+
+
+✅ CONFIRMATION
+
+
+
+You’re In — Your Video Access Is Ready ✅
+
+
+
+(You can also say: “Check your email for access” if applicable)
+
+
+
+⸻
+
+
+
+👀 TRANSITION
+
+
+
+Before you go…
+
+
+
+⸻
+
+
+
+🎯 OFFER HEADLINE
+
+
+
+Want Additional Guidance to Help You Complete Your SF-86 with Confidence?
+
+
+
+⸻
+
+
+
+💡 DESCRIPTION (KEEP IT SAFE + PROFESSIONAL)
+
+
+
+If you’d like extra support, you can book a one-on-one consultation to walk through general questions and help you better understand how to approach your SF-86 using publicly available information.
+
+
+
+⸻
+
+
+
+✅ BENEFITS
+• ✔ Get clarity on sections you’re unsure about
+• ✔ Ask general questions about completing your form
+• ✔ Reduce confusion and second-guessing
+• ✔ Feel more confident before submitting
+
+
+
+⸻
+
+
+
+🔘 MAIN BUTTON (UPSELL)
+
+
+
+📞 YES — BOOK MY CONSULTATION ($97–$197)
+
+
+
+(We can dial in your price depending on your strategy)
+
+
+
+⸻
+
+
+
+❌ DECLINE BUTTON (IMPORTANT)
+
+
+
+No thanks, I’ll continue with the video
+
+
+
+Make this smaller and less bold.
+
+
+
+⸻
+
+
+
+🔒 COMPLIANCE (VERY IMPORTANT HERE)
+
+
+
+Add this under the buttons:
+
+
+
+Disclaimer:
+This consultation is for educational purposes only and is based on publicly available information.
+It does not provide legal advice or official government guidance.
+No specific outcomes can be guaranteed.
+
+
+
+⸻
+
+
+
+🎯 PRICING STRATEGY (REAL TALK)
+
+
+
+Start here:
+• 💰 Video: $99
+• 💰 Consultation: $300
+
+Technical Requirements
+
+Ensure the structure is compatible with React-based output and can be easily exported (dist build) for integration into WordPress via HTML widgets. Keep components modular and easy to adjust. Maintain clean code structure and consistent spacing.
